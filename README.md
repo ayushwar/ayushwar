@@ -1,7 +1,6 @@
                                            
     # Hi 👋 I'm Ayushwar
 
-![snake animation](https://github.com/ayushwar/ayushwar/blob/output/github-contribution-grid-snake.svg) 
 <H1> 👋 Hi, I’m @ayush ahirwar</H1> 
  
 
