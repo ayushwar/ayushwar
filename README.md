@@ -1,75 +1,53 @@
-&#x20;\<div align="center">
+&#x20;\<br clear="both">
 
-# Hey there! I'm Ayush Airwar 👋
+\<h1 align="left">Hey, What's Up?\</h1>
 
-### Backend Developer | IT Engineer | Problem Solver
+###
 
-Building things, breaking things, and learning how to build them better.
+\<p align="left"> B.Tech IT Engineer | Aspiring Backend Developer based in India\<br> 🎓 Graduate from UIT RGPV Bhopal (2026 Batch)\<br> 💬 Ask me about Go, Backend Development, REST APIs or when you're stuck in DSA... \</p>
 
-📍 Bhopal, India
+###
 
-\<a href="[https://github.com/ayushwar](https://github.com/ayushwar)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<br clear="both">
 
+\<div align="left">
+&#x20; \<a href="YOUR_LINKEDIN_URL" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge](https://img.shields.io/static/v1?message=LinkedIn\&logo=linkedin\&label=\&color=0077B5\&logoColor=white\&labelColor=\&style=for-the-badge)" height="25" alt="linkedin logo" />
+&#x20; \</a>
+&#x20; \<a href="YOUR_X_URL" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/static/v1?message=X&logo=twitter&label=&color=black&logoColor=white&labelColor=&style=for-the-badge](https://img.shields.io/static/v1?message=X\&logo=twitter\&label=\&color=black\&logoColor=white\&labelColor=\&style=for-the-badge)" height="25" alt="twitter logo" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/ayushwar](https://github.com/ayushwar)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge](https://img.shields.io/static/v1?message=GitHub\&logo=github\&label=\&color=181717\&logoColor=white\&labelColor=\&style=for-the-badge)" height="25" alt="github logo" />
+&#x20; \</a>
 \</div>
 
----
+###
 
-## 👨‍💻 About Me
+\<br clear="both">
 
-- 🎓 B.Tech in Information Technology — UIT RGPV Bhopal (2026).
-- 💻 Interested in Backend Development and Software Engineering.
-- 🚀 Building backend applications using Go.
-- 🧠 Practicing Data Structures & Algorithms.
-- 🌱 Exploring scalable systems, Docker, Redis and databases.
+\<img align="right" height="233" src="[https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)" />
 
----
+###
 
-## 🛠️ Tech Stack
+\<div align="center">   \<img src="[https://skillicons.dev/icons?i=go](https://skillicons.dev/icons?i=go)" height="60" alt="go logo" />   \<img width="12" />   \<img src="[https://skillicons.dev/icons?i=py](https://skillicons.dev/icons?i=py)" height="60" alt="python logo" />   \<img width="12" />   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" height="60" alt="javascript logo" />   \<img width="12" />   \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" height="60" alt="cplusplus logo" />   \<img width="12" />   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" height="60" alt="react logo" />   \<img width="12" />   \<img src="[https://cdn.simpleicons.org/html5/E34F26](https://cdn.simpleicons.org/html5/E34F26)" height="60" alt="html5 logo" />   \<img width="12" />   \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" height="60" alt="css logo" />   \<img width="12" />   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg)" height="60" alt="linux logo" />   \<img width="12" />   \<img src="[https://cdn.simpleicons.org/mongodb/47A248](https://cdn.simpleicons.org/mongodb/47A248)" height="60" alt="mongodb logo" />   \<img width="12" />   \<img src="[https://cdn.simpleicons.org/redis/DC382D](https://cdn.simpleicons.org/redis/DC382D)" height="60" alt="redis logo" />   \<img width="12" />   \<img src="[https://cdn.simpleicons.org/mysql/4479A1](https://cdn.simpleicons.org/mysql/4479A1)" height="60" alt="mysql logo" />   \<img width="12" />   \<img src="[https://cdn.simpleicons.org/git/F05032](https://cdn.simpleicons.org/git/F05032)" height="60" alt="git logo" />   \<img width="12" />   \<img src="[https://skillicons.dev/icons?i=postgres,docker,postman](https://skillicons.dev/icons?i=postgres,docker,postman)" height="60" alt="postgres docker postman logos" /> \</div>
 
-\<div align="center">
+###
 
-### Languages
+\<br clear="both">
 
-\<img src="[https://skillicons.dev/icons?i=go,cpp,python,js](https://skillicons.dev/icons?i=go,cpp,python,js)" />
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/ayushwar/ayushwar/output/pacman-contribution-graph-dark.svg](https://raw.githubusercontent.com/ayushwar/ayushwar/output/pacman-contribution-graph-dark.svg)">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/ayushwar/ayushwar/output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/ayushwar/ayushwar/output/pacman-contribution-graph.svg)">
+&#x20; \<img alt="pacman contribution graph" src="[https://raw.githubusercontent.com/ayushwar/ayushwar/output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/ayushwar/ayushwar/output/pacman-contribution-graph.svg)">
+\</picture>
 
-### Backend & Database
+###
 
-\<img src="[https://skillicons.dev/icons?i=go,mysql,mongodb,redis,postgres](https://skillicons.dev/icons?i=go,mysql,mongodb,redis,postgres)" />
+\<br clear="both">
 
-### Tools & Technologies
-
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux)" />
-
+\<div>
+&#x20; \<img style="width:100%" src="[https://capsule-render.vercel.app/api?type=waving&height=111&section=footer&reversal=false&text=WELCOME!!&fontSize=65&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=%23ffffff&strokeWidth=15&animation=blink&descSize=25&descAlign=50&descAlignY=50&textBg=false&color=random](https://capsule-render.vercel.app/api?type=waving\&height=111\&section=footer\&reversal=false\&text=WELCOME!!\&fontSize=65\&fontColor=FFFFFF\&fontAlign=50\&fontAlignY=50\&rotate=0\&stroke=%23ffffff\&strokeWidth=15\&animation=blink\&descSize=25\&descAlign=50\&descAlignY=50\&textBg=false\&color=random)" />
 \</div>
 
----
-
-## 🚀 Featured Projects
-
-- **E-Learning Platform** — A role-based learning platform with authentication, courses, MCQs and progress tracking.
-- **NotifyX** — A WhatsApp notification platform with JWT authentication and PostgreSQL.
-- **Mood Predictor** — A web application built using Flask, SQLite and React.
-
----
-
-## 📊 GitHub Stats
-
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ayushwar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ayushwar\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-
-\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=ayushwar&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ayushwar\&theme=tokyonight\&hide_border=true)" />
-
-\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ayushwar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushwar\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-\<div align="center">
-
-### 💬 Let's Build Something Together!
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:6C63FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0077B5,100:6C63FF\&height=120\&section=footer)" />
-
-\</div>
+###
