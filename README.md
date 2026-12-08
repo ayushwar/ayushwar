@@ -1,60 +1,34 @@
-                                           
-    # Hi 👋 I'm Ayushwar
+# Hey, What's Up? 👋
 
-<H1> 👋 Hi, I’m @ayush ahirwar</H1> 
- 
+I'm **Ayush Airwar**, a B.Tech graduate in Information Technology from **UIT RGPV Bhopal (2026 batch)**, based in India.
 
+💻 Interested in Backend Development, Software Engineering, and building real-world applications.
 
+🌱 Currently strengthening my skills in Go, REST APIs, Database Management, and Data Structures & Algorithms.
 
-<h3>
-  contact me 
-</h3>
-<!-- [![LinkedIn](https://th.bing.com/th/id/OIP.P_z8uTsVJ8tmPn2prJwOpQHaHa?rs=1&pid=ImgDetMain)](https://www.linkedin.com/in/ayush-x-ahirwar) -->
-<a href="https://www.linkedin.com/in/ayush-x-ahirwar" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="40" height="40">
-</a>
+💬 Ask me about Go, Backend Development, REST APIs, and MySQL.
 
-### 🚀 Languages & Tools:
+---
 
-<a href="https://go.dev/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="40" height="40">
-</a>
+### Connect with me
 
-<a href="https://cplusplus.com/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" width="40" height="40">
-</a>
-<a href="https://www.python.org/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" width="40" height="40">
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" width="40" height="40">
-</a>
-<a href="https://tailwindcss.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" width="40" height="40">
-</a>
-<a href="https://reactjs.org/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png" width="40" height="40">
-</a>
-<a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968342.png" width="40" height="40">
-</a>
-<a href="https://nodejs.org/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" width="40" height="40">
-</a>
-<a href="https://leetcode.com/u/ayushwar/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" width="40" height="40">
-</a>
-<a href="https://git-scm.com/" target="_blank">
-    <img src="https://th.bing.com/th/id/OIP.q0DQLwqov4XeEv1FvaWwwAHaHa?rs=1&pid=ImgDetMain" width="40" height="40">
-</a>
-<a href="https://github.com/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" width="40" height="40">
-</a>
+\<div align="left">   \<a href="[https://github.com/ayushwar](https://github.com/ayushwar)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" height="25"/>   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="25"/>   \</a> \</div>
 
+---
 
+### Tech Stack & Tools
 
+\<div align="center">   \<img src="[https://skillicons.dev/icons?i=go,cpp,python,js,html,css,react](https://skillicons.dev/icons?i=go,cpp,python,js,html,css,react)" height="50"/>   \<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres,git,github,docker,postman,vscode](https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres,git,github,docker,postman,vscode)" height="50"/> \</div>
 
-<!---
-ayushwar/ayushwar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+### Currently Working On
+
+- Building Backend Applications using Go.
+- Developing REST APIs and authentication systems.
+- Improving problem-solving and DSA skills.
+- Exploring Docker, Redis, and scalable backend architectures.
+
+---
+
+\<div align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=111&section=footer&text=THANKS%20FOR%20VISITING!&fontSize=35&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&color=gradient](https://capsule-render.vercel.app/api?type=waving\&height=111\&section=footer\&text=THANKS%20FOR%20VISITING!\&fontSize=35\&fontColor=FFFFFF\&fontAlign=50\&fontAlignY=50\&color=gradient)"/> \</div>
