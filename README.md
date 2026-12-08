@@ -22,7 +22,7 @@ Backend Developer and Software Engineering Enthusiast based in India<br>
   <a href="YOUR_X_URL" target="_blank">
     <img src="https://img.shields.io/static/v1?message=X&logo=twitter&label=&color=black&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:ayush.ahirwar2226@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
   </a>
 </div>
