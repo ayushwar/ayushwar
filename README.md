@@ -1,34 +1,75 @@
-# Hey, What's Up? 👋
+&#x20;\<div align="center">
 
-I'm **Ayush Airwar**, a B.Tech graduate in Information Technology from **UIT RGPV Bhopal (2026 batch)**, based in India.
+# Hey there! I'm Ayush Airwar 👋
 
-💻 Interested in Backend Development, Software Engineering, and building real-world applications.
+### Backend Developer | IT Engineer | Problem Solver
 
-🌱 Currently strengthening my skills in Go, REST APIs, Database Management, and Data Structures & Algorithms.
+Building things, breaking things, and learning how to build them better.
 
-💬 Ask me about Go, Backend Development, REST APIs, and MySQL.
+📍 Bhopal, India
 
----
+\<a href="[https://github.com/ayushwar](https://github.com/ayushwar)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-### Connect with me
-
-\<div align="left">   \<a href="[https://github.com/ayushwar](https://github.com/ayushwar)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" height="25"/>   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" height="25"/>   \</a> \</div>
+\</div>
 
 ---
 
-### Tech Stack & Tools
+## 👨‍💻 About Me
 
-\<div align="center">   \<img src="[https://skillicons.dev/icons?i=go,cpp,python,js,html,css,react](https://skillicons.dev/icons?i=go,cpp,python,js,html,css,react)" height="50"/>   \<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres,git,github,docker,postman,vscode](https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres,git,github,docker,postman,vscode)" height="50"/> \</div>
-
----
-
-### Currently Working On
-
-- Building Backend Applications using Go.
-- Developing REST APIs and authentication systems.
-- Improving problem-solving and DSA skills.
-- Exploring Docker, Redis, and scalable backend architectures.
+- 🎓 B.Tech in Information Technology — UIT RGPV Bhopal (2026).
+- 💻 Interested in Backend Development and Software Engineering.
+- 🚀 Building backend applications using Go.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🌱 Exploring scalable systems, Docker, Redis and databases.
 
 ---
 
-\<div align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&height=111&section=footer&text=THANKS%20FOR%20VISITING!&fontSize=35&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&color=gradient](https://capsule-render.vercel.app/api?type=waving\&height=111\&section=footer\&text=THANKS%20FOR%20VISITING!\&fontSize=35\&fontColor=FFFFFF\&fontAlign=50\&fontAlignY=50\&color=gradient)"/> \</div>
+## 🛠️ Tech Stack
+
+\<div align="center">
+
+### Languages
+
+\<img src="[https://skillicons.dev/icons?i=go,cpp,python,js](https://skillicons.dev/icons?i=go,cpp,python,js)" />
+
+### Backend & Database
+
+\<img src="[https://skillicons.dev/icons?i=go,mysql,mongodb,redis,postgres](https://skillicons.dev/icons?i=go,mysql,mongodb,redis,postgres)" />
+
+### Tools & Technologies
+
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux)" />
+
+\</div>
+
+---
+
+## 🚀 Featured Projects
+
+- **E-Learning Platform** — A role-based learning platform with authentication, courses, MCQs and progress tracking.
+- **NotifyX** — A WhatsApp notification platform with JWT authentication and PostgreSQL.
+- **Mood Predictor** — A web application built using Flask, SQLite and React.
+
+---
+
+## 📊 GitHub Stats
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ayushwar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ayushwar\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=ayushwar&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ayushwar\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ayushwar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushwar\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💬 Let's Build Something Together!
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:6C63FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0077B5,100:6C63FF\&height=120\&section=footer)" />
+
+\</div>
